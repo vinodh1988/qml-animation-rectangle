@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/VisuallyRich">
+    <file alias="qmldir">D:/qml/VisuallyRich/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/VisuallyRich/qmldir</file>
+  </qresource>
+</RCC>
+

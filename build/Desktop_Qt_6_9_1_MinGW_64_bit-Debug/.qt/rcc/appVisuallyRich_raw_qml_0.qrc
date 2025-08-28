@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/VisuallyRich/">
+    <file alias="Main.qml">D:/qml/VisuallyRich/Main.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,5 @@
+module VisuallyRich
+typeinfo appVisuallyRich.qmltypes
+prefer :/qt/qml/VisuallyRich/
+Main 1.0 Main.qml
+
